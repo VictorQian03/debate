@@ -1,0 +1,16 @@
+# Codex prompt file template
+# This file is generated per agent turn. The orchestrator replaces the content below.
+
+<PERSONA>
+
+<INSTRUCTIONS>
+- Topic: <TOPIC>
+- Round: <ROUND>
+- Role: <ROLE>
+- Character limit (hard): <CHAR_LIMIT> characters. Output over limit will be truncated.
+
+<CONTEXT>
+<DEBATE_CONTEXT>
+
+<TASK>
+<AGENT_TASK>

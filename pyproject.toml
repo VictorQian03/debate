@@ -1,0 +1,35 @@
+[project]
+name = "debate"
+version = "0.1.0"
+description = "Local 2v2 AI debate tournament with independent judges."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "textual",
+]
+
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.8.0",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+exclude = [
+  ".venv",
+  "runs",
+  "artifacts",
+]
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

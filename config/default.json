@@ -1,0 +1,18 @@
+{
+  "agent_command_template": "codex exec --skip-git-repo-check -m gpt-5.1-codex-mini -c model_reasoning_effort=\"high\" -",
+  "prompt_log_mode": "jsonl",
+  "context": {
+    "mode": "fresh_round",
+    "max_round_recap_chars": 1800,
+    "max_current_round_chars": 6000,
+    "max_team_recap_chars": 1200
+  },
+  "char_limits": {
+    "opening_statement": 1800,
+    "cross_exam_question": 600,
+    "cross_exam_answer": 1200,
+    "closing_statement": 1400,
+    "team_coordination": 1200,
+    "judge_decision": 2000
+  }
+}
